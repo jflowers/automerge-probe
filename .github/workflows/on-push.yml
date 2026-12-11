@@ -1,0 +1,10 @@
+name: on-push
+on:
+  push:
+    branches: [main]
+permissions: {}
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "push to main by ${{ github.actor }} at ${{ github.sha }}"
